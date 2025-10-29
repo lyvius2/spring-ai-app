@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: walter-toy
+
+server:
+  port: 8080
+
+# Feign 설정
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 5000
+        loggerLevel: basic
+
