@@ -1,4 +1,4 @@
-package com.example
+package com.walter
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication

@@ -1,6 +1,10 @@
 spring:
   application:
     name: walter-toy
+  ai:
+    chat:
+      client:
+        enabled: true
 
 server:
   port: 8080
@@ -13,4 +17,3 @@ feign:
         connectTimeout: 5000
         readTimeout: 5000
         loggerLevel: basic
-
