@@ -35,6 +35,19 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-web")
     implementation("org.springframework.boot:spring-boot-starter-actuator")
     
+    // Spring Data JPA
+    implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+    
+    // H2Database
+    implementation("com.h2database:h2:2.2.224")
+    
+    // Lombok
+    compileOnly("org.projectlombok:lombok")
+    annotationProcessor("org.projectlombok:lombok")
+    
+    // Micrometer - Prometheus
+    implementation("io.micrometer:micrometer-registry-prometheus")
+    
     // Spring Cloud OpenFeign
     implementation("org.springframework.cloud:spring-cloud-starter-openfeign")
     
@@ -46,6 +59,7 @@ dependencies {
     // Spring AI
     implementation("org.springframework.ai:spring-ai-openai")
     implementation("org.springframework.ai:spring-ai-starter-model-openai")
+    implementation("com.openai:openai-java:4.0.0")
 
     // Utils
     implementation("org.apache.commons:commons-lang3:3.19.0")
